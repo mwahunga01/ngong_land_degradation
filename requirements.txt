@@ -1,0 +1,5 @@
+earthengine-api==0.1.402
+geemap==0.32.0
+matplotlib==3.7.2
+numpy==1.24.3
+torch==2.0.1
